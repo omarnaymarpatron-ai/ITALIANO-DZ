@@ -39,13 +39,6 @@ button {
   <link rel="manifest" href="./manifest.json">
 <meta name="theme-color" content="#087b48">
 </head>
-  <script>
-if ("serviceWorker" in navigator) {
-  window.addEventListener("load", () => {
-    navigator.serviceWorker.register("./sw.js");
-  });
-}
-</script>
 <body>
 
 <header>
@@ -111,6 +104,12 @@ document.getElementById("result").innerHTML =
 correct ? "✅ إجابة صحيحة!" : "❌ حاول مرة أخرى!";
 }
 </script>
-
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js");
+  });
+}
+</script>
 </body>
 </html>
