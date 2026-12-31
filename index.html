@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ITALIANO DZ</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #f2f5f3;
+  color: #18352b;
+  text-align: center;
+}
+header {
+  background: #087b48;
+  color: white;
+  padding: 25px;
+}
+h1 { margin: 5px; }
+.container { padding: 18px; }
+.card {
+  background: white;
+  margin: 15px 0;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 2px 8px #ccc;
+}
+button {
+  background: #087b48;
+  color: white;
+  border: 0;
+  padding: 12px 22px;
+  border-radius: 9px;
+  font-size: 17px;
+  margin: 5px;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>🇮🇹 ITALIANO DZ</h1>
+<p>تعلم اللغة الإيطالية من الصفر</p>
+</header>
+
+<div class="container">
+
+<div class="card">
+<h2>📚 الدروس</h2>
+<p>تعلم الإيطالية خطوة بخطوة</p>
+<button onclick="lesson()">ابدأ التعلم</button>
+</div>
+
+<div class="card">
+<h2>📝 الاختبارات</h2>
+<p>اختبر معلوماتك في اللغة الإيطالية</p>
+<button onclick="quiz()">ابدأ الاختبار</button>
+</div>
+
+<div class="card">
+<h2>🔤 الكلمات اليومية</h2>
+<p>كلمات إيطالية مع ترجمتها العربية</p>
+<button onclick="words()">تعلم الكلمات</button>
+</div>
+
+<div id="result" class="card">
+أهلاً بك في تطبيق ITALIANO DZ
+</div>
+
+</div>
+
+<script>
+function lesson() {
+document.getElementById("result").innerHTML =
+"<h2>الدرس الأول: التحية</h2>" +
+"<p>Ciao = مرحباً</p>" +
+"<p>Buongiorno = صباح الخير</p>" +
+"<p>Buonasera = مساء الخير</p>" +
+"<p>Grazie = شكراً</p>";
+}
+
+function words() {
+document.getElementById("result").innerHTML =
+"<h2>كلمات إيطالية</h2>" +
+"<p>Casa = منزل</p>" +
+"<p>Libro = كتاب</p>" +
+"<p>Scuola = مدرسة</p>" +
+"<p>Acqua = ماء</p>";
+}
+
+function quiz() {
+document.getElementById("result").innerHTML =
+"<h2>اختبار صغير</h2>" +
+"<p>ماذا تعني كلمة Grazie؟</p>" +
+"<button onclick='check(true)'>شكراً</button>" +
+"<button onclick='check(false)'>منزل</button>";
+}
+
+function check(correct) {
+document.getElementById("result").innerHTML =
+correct ? "✅ إجابة صحيحة!" : "❌ حاول مرة أخرى!";
+}
+</script>
+
+</body>
+</html>
