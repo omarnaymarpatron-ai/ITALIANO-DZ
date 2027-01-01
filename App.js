@@ -1,16 +1,3 @@
-
-const result = document.getElementById("result");
-
-const program = {
-  "2AS": {
-    title: "Seconda classe secondaria",
-    arabic: "السنة الثانية ثانوي",
-    units: [
-      {
-        title: "In classe",
-        arabic: "داخل القسم",
-        words: [
-          ["La scuola", "المدرسة"],
           ["Il libro", "الكتاب"],
           ["La penna", "القلم"],
           ["Il quaderno", "الكراس"],
