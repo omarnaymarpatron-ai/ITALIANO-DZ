@@ -1,115 +1,131 @@
+
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="it">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>ITALIANO DZ</title>
+
+<meta name="theme-color" content="#087b48">
+<meta name="description" content="Imparare l'italiano per gli studenti algerini">
+
+<link rel="manifest" href="./manifest.json">
+<link rel="stylesheet" href="./style.css">
+
 <style>
-body {
-  margin: 0;
-  font-family: Arial;
-  background: #f2f5f3;
-  color: #18352b;
-  text-align: center;
-}
-header {
+.hero {
   background: #087b48;
   color: white;
-  padding: 25px;
+  padding: 25px 15px;
 }
-h1 { margin: 5px; }
-.container { padding: 18px; }
-.card {
-  background: white;
-  margin: 15px 0;
-  padding: 20px;
-  border-radius: 15px;
-  box-shadow: 0 2px 8px #ccc;
+
+.hero h1 {
+  font-size: 30px;
 }
-button {
-  background: #087b48;
-  color: white;
-  border: 0;
-  padding: 12px 22px;
-  border-radius: 9px;
+
+.subtitle {
   font-size: 17px;
-  margin: 5px;
+}
+
+.main-button {
+  width: 90%;
+  max-width: 350px;
+  margin: 8px auto;
+  display: block;
+}
+
+#result {
+  line-height: 1.9;
+  min-height: 100px;
+}
+
+.section-title {
+  color: #087b48;
+}
+
+.footer {
+  padding: 25px;
+  font-size: 14px;
 }
 </style>
-  <link rel="manifest" href="./manifest.json">
-<meta name="theme-color" content="#087b48">
 </head>
+
 <body>
 
-<header>
-<h1>🇮🇹 ITALIANO DZ</h1>
-<p>تعلم اللغة الإيطالية من الصفر</p>
+<header class="hero">
+  <h1>🇮🇹 ITALIANO DZ</h1>
+  <h2>Benvenuti!</h2>
+  <p>مرحباً بكم في منصة تعلم اللغة الإيطالية</p>
+  <p>Impara l'italiano passo dopo passo</p>
+  <p>تعلم الإيطالية خطوة بخطوة</p>
 </header>
 
-<div class="container">
+<main class="container">
 
-<div class="card">
-<h2>📚 الدروس</h2>
-<p>تعلم الإيطالية خطوة بخطوة</p>
-<button onclick="lesson()">ابدأ التعلم</button>
-</div>
+  <div class="card">
+    <h2 class="section-title">📚 Lezioni – الدروس</h2>
+    <p>Scopri le lezioni scolastiche.</p>
+    <p>اكتشف الدروس المدرسية.</p>
+    <button class="main-button" onclick="lesson()">
+      Inizia le lezioni – ابدأ الدروس
+    </button>
+  </div>
 
-<div class="card">
-<h2>📝 الاختبارات</h2>
-<p>اختبر معلوماتك في اللغة الإيطالية</p>
-<button onclick="quiz()">ابدأ الاختبار</button>
-</div>
+  <div class="card">
+    <h2 class="section-title">🔤 Vocabolario – المفردات</h2>
+    <p>Impara nuove parole italiane.</p>
+    <p>تعلم كلمات إيطالية جديدة.</p>
+    <button class="main-button" onclick="words()">
+      Impara le parole – تعلم الكلمات
+    </button>
+  </div>
 
-<div class="card">
-<h2>🔤 الكلمات اليومية</h2>
-<p>كلمات إيطالية مع ترجمتها العربية</p>
-<button onclick="words()">تعلم الكلمات</button>
-</div>
+  <div class="card">
+    <h2 class="section-title">📝 Esercizi – التمارين</h2>
+    <p>Metti alla prova le tue conoscenze.</p>
+    <p>اختبر معلوماتك.</p>
+    <button class="main-button" onclick="quiz()">
+      Inizia gli esercizi – ابدأ التمارين
+    </button>
+  </div>
 
-<div id="result" class="card">
-أهلاً بك في تطبيق ITALIANO DZ
-</div>
+  <div class="card">
+    <h2 class="section-title">🎓 Verifiche – الاختبارات</h2>
+    <p>Valuta il tuo livello.</p>
+    <p>قيّم مستواك.</p>
+    <button class="main-button" onclick="test()">
+      Inizia la verifica – ابدأ الاختبار
+    </button>
+  </div>
 
-</div>
+  <div id="result" class="card">
+    <h2>Benvenuto in ITALIANO DZ!</h2>
+    <p>مرحباً بك في تطبيق تعلم الإيطالية.</p>
+    <p>Scegli una sezione per iniziare.</p>
+    <p>اختر قسماً للبدء.</p>
+  </div>
 
-<script>
-function lesson() {
-document.getElementById("result").innerHTML =
-"<h2>الدرس الأول: التحية</h2>" +
-"<p>Ciao = مرحباً</p>" +
-"<p>Buongiorno = صباح الخير</p>" +
-"<p>Buonasera = مساء الخير</p>" +
-"<p>Grazie = شكراً</p>";
-}
+</main>
 
-function words() {
-document.getElementById("result").innerHTML =
-"<h2>كلمات إيطالية</h2>" +
-"<p>Casa = منزل</p>" +
-"<p>Libro = كتاب</p>" +
-"<p>Scuola = مدرسة</p>" +
-"<p>Acqua = ماء</p>";
-}
+<footer class="footer">
+  <p>ITALIANO DZ 🇮🇹🇩🇿</p>
+  <p>Educazione – Istruzione – Successo</p>
+  <p>التعليم – المعرفة – النجاح</p>
+</footer>
 
-function quiz() {
-document.getElementById("result").innerHTML =
-"<h2>اختبار صغير</h2>" +
-"<p>ماذا تعني كلمة Grazie؟</p>" +
-"<button onclick='check(true)'>شكراً</button>" +
-"<button onclick='check(false)'>منزل</button>";
-}
+<script src="./app.js"></script>
 
-function check(correct) {
-document.getElementById("result").innerHTML =
-correct ? "✅ إجابة صحيحة!" : "❌ حاول مرة أخرى!";
-}
-</script>
 <script>
 if ("serviceWorker" in navigator) {
-  window.addEventListener("load", () => {
-    navigator.serviceWorker.register("./sw.js");
+  window.addEventListener("load", function() {
+    navigator.serviceWorker.register("./sw.js")
+      .catch(function(error) {
+        console.log("Service Worker:", error);
+      });
   });
 }
 </script>
+
 </body>
 </html>
