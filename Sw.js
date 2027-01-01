@@ -1,12 +1,15 @@
 
-const CACHE_NAME = "italiano-dz-v2";
+
+const CACHE_NAME = "italiano-dz-v3";
 
 const FILES = [
   "./",
   "./index.html",
-  "./style.css",
-  "./app.js",
-  "./manifest.json"
+  "./Style.css",
+  "./App.js",
+  "./Manifest.json",
+  "./icon-192.png",
+  "./icon-512.png"
 ];
 
 self.addEventListener("install", event => {
