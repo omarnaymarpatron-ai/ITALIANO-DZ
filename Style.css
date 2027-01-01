@@ -6,61 +6,105 @@
 body {
   margin: 0;
   font-family: Arial, sans-serif;
-  background: #f2f5f3;
-  color: #18352b;
+  background: #f1f5f2;
+  color: #26352c;
   text-align: center;
+  line-height: 1.7;
 }
 
-header {
-  background: #087b48;
+.hero {
+  background: linear-gradient(135deg, #087b48, #00a05a);
   color: white;
-  padding: 25px 15px;
+  padding: 30px 15px;
+  border-bottom: 5px solid #ce2b37;
 }
 
-header h1 {
+.hero h1 {
+  font-size: 29px;
   margin: 5px;
-  font-size: 28px;
+}
+
+.hero h2 {
+  margin: 8px;
 }
 
 .container {
-  width: 100%;
-  max-width: 650px;
-  margin: auto;
-  padding: 15px;
+  width: 94%;
+  max-width: 700px;
+  margin: 20px auto;
 }
 
 .card {
   background: white;
-  margin: 15px 0;
+  margin: 15px auto;
   padding: 20px;
   border-radius: 15px;
-  box-shadow: 0 2px 8px #ccc;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.section-title {
+  color: #087b48;
 }
 
 button {
   background: #087b48;
   color: white;
-  border: 0;
-  padding: 12px 22px;
-  border-radius: 9px;
+  border: none;
+  padding: 13px 18px;
+  margin: 7px;
+  border-radius: 10px;
   font-size: 16px;
-  margin: 5px;
   cursor: pointer;
 }
 
-button:hover {
-  background: #065c37;
+button:active {
+  background: #055c36;
+  transform: scale(0.98);
 }
 
-h2 {
+.main-button {
+  width: 90%;
+  max-width: 350px;
+  display: block;
+  margin: 10px auto;
+}
+
+#result {
+  line-height: 1.9;
+  min-height: 100px;
+}
+
+#result .card {
+  text-align: center;
+}
+
+#result h2,
+#result h3 {
   color: #087b48;
 }
 
-p {
-  line-height: 1.8;
+#result p {
+  font-size: 17px;
 }
 
-footer {
+.footer {
+  background: #087b48;
+  color: white;
   padding: 20px;
-  color: #666;
+  margin-top: 25px;
+}
+
+@media (max-width: 480px) {
+  .hero h1 {
+    font-size: 25px;
+  }
+
+  button {
+    width: 90%;
+    max-width: 350px;
+  }
+
+  .card {
+    padding: 15px;
+  }
 }
