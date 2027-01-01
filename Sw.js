@@ -1,9 +1,12 @@
 
+
 const CACHE_NAME = "italiano-dz-v2";
 
 const FILES = [
   "./",
   "./index.html",
+  "./style.css",
+  "./app.js",
   "./manifest.json"
 ];
 
@@ -36,4 +39,3 @@ self.addEventListener("fetch", event => {
     })
   );
 });
-
