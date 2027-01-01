@@ -1,5 +1,4 @@
 
-
 const CACHE_NAME = "italiano-dz-v2";
 
 const FILES = [
