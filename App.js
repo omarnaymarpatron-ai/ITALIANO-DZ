@@ -78,20 +78,14 @@ const program = {
   }
 };
 
-// عرض السنوات
 function lesson() {
   result.innerHTML = `
     <h2>📚 Scegli la classe</h2>
-    <button onclick="showYear('2AS')">
-      Seconda classe – السنة الثانية
-    </button>
-    <button onclick="showYear('3AS')">
-      Terza classe – السنة الثالثة
-    </button>
+    <button onclick="showYear('2AS')">Seconda classe</button>
+    <button onclick="showYear('3AS')">Terza classe</button>
   `;
 }
 
-// عرض وحدات السنة
 function showYear(year) {
   const data = program[year];
 
@@ -113,7 +107,6 @@ function showYear(year) {
   `;
 }
 
-// عرض الدرس
 function showUnit(year, index) {
   const unit = program[year].units[index];
 
@@ -132,27 +125,24 @@ function showUnit(year, index) {
   `;
 }
 
-// المفردات
 function words() {
   result.innerHTML = `
     <h2>🔤 Vocabolario</h2>
-    <p>Scegli una classe per imparare nuove parole.</p>
+    <p>Scegli una classe.</p>
     <button onclick="showYear('2AS')">Seconda classe</button>
     <button onclick="showYear('3AS')">Terza classe</button>
   `;
 }
 
-// التمارين
 function quiz() {
   result.innerHTML = `
     <h2>📝 Esercizio</h2>
     <p>Che cosa significa "La scuola"?</p>
-    <button onclick="check(true)">المدرسة</button>
-    <button onclick="check(false)">المنزل</button>
+    <button onclick="check(true)">La scuola = المدرسة</button>
+    <button onclick="check(false)">La scuola = المنزل</button>
   `;
 }
 
-// تصحيح الإجابة
 function check(correct) {
   result.innerHTML = correct
     ? "<h2>✅ Risposta corretta!</h2>"
@@ -164,7 +154,6 @@ function check(correct) {
   `;
 }
 
-// الاختبارات
 function test() {
   quiz();
 }
