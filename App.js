@@ -1,3 +1,16 @@
+
+const result = document.getElementById("result");
+
+const program = {
+  "2AS": {
+    title: "Seconda classe secondaria",
+    arabic: "السنة الثانية ثانوي",
+    units: [
+      {
+        title: "In classe",
+        arabic: "داخل القسم",
+        words: [
+          ["La scuola", "المدرسة"],
           ["Il libro", "الكتاب"],
           ["La penna", "القلم"],
           ["Il quaderno", "الكراس"],
@@ -65,68 +78,93 @@
   }
 };
 
+// عرض السنوات
 function lesson() {
   result.innerHTML = `
     <h2>📚 Scegli la classe</h2>
-    <button onclick="showYear('2AS')">Seconda classe – السنة الثانية</button>
-    <button onclick="showYear('3AS')">Terza classe – السنة الثالثة</button>
+    <button onclick="showYear('2AS')">
+      Seconda classe – السنة الثانية
+    </button>
+    <button onclick="showYear('3AS')">
+      Terza classe – السنة الثالثة
+    </button>
   `;
 }
 
+// عرض وحدات السنة
 function showYear(year) {
   const data = program[year];
 
   result.innerHTML = `
     <h2>${data.title}</h2>
     <h3>${data.arabic}</h3>
+
     ${data.units.map((unit, i) => `
       <div class="card">
         <h3>${i + 1}. ${unit.title}</h3>
         <p>${unit.arabic}</p>
         <button onclick="showUnit('${year}', ${i})">
-          Apri lezione – افتح الدرس
+          Apri lezione
         </button>
       </div>
     `).join("")}
-    <button onclick="lesson()">Indietro – رجوع</button>
+
+    <button onclick="lesson()">⬅ Indietro</button>
   `;
 }
 
+// عرض الدرس
 function showUnit(year, index) {
   const unit = program[year].units[index];
 
   result.innerHTML = `
     <h2>${unit.title}</h2>
     <h3>${unit.arabic}</h3>
-    <h3>Vocabolario – المفردات</h3>
+    <h3>Vocabolario</h3>
+
     ${unit.words.map(word => `
       <p><strong>${word[0]}</strong> = ${word[1]}</p>
     `).join("")}
+
     <button onclick="showYear('${year}')">
-      Indietro – رجوع
+      ⬅ Indietro
     </button>
   `;
 }
 
+// المفردات
 function words() {
-  lesson();
+  result.innerHTML = `
+    <h2>🔤 Vocabolario</h2>
+    <p>Scegli una classe per imparare nuove parole.</p>
+    <button onclick="showYear('2AS')">Seconda classe</button>
+    <button onclick="showYear('3AS')">Terza classe</button>
+  `;
 }
 
+// التمارين
 function quiz() {
   result.innerHTML = `
-    <h2>Esercizio – تمرين</h2>
+    <h2>📝 Esercizio</h2>
     <p>Che cosa significa "La scuola"?</p>
     <button onclick="check(true)">المدرسة</button>
     <button onclick="check(false)">المنزل</button>
   `;
 }
 
+// تصحيح الإجابة
 function check(correct) {
   result.innerHTML = correct
-    ? "<h2>✅ Risposta corretta!</h2><p>إجابة صحيحة!</p>"
-    : "<h2>❌ Riprova!</h2><p>حاول مرة أخرى.</p>";
+    ? "<h2>✅ Risposta corretta!</h2>"
+    : "<h2>❌ Riprova!</h2>";
+
+  result.innerHTML += `
+    <button onclick="quiz()">Riprova</button>
+    <button onclick="lesson()">Torna alle lezioni</button>
+  `;
 }
 
+// الاختبارات
 function test() {
   quiz();
 }
